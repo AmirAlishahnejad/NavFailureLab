@@ -1,0 +1,44 @@
+# Runtime files
+.runtime/
+
+# ROS2 generated files
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Large experiment data
+*.db3
+*.mcap
+*.bag
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Private research materials
+/docs/
+/literature/
+/ideas/
+/failure_cases/
+/experiments/
+/LOG.md
+
+# Raw experimental outputs
+/results/
+*.log
+
+# Credentials and local settings
+.env
+.env.*
+*.pem
+*.key
