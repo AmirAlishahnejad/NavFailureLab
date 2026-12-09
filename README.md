@@ -155,3 +155,18 @@ This project builds upon the ROS 2, Nav2, Gazebo, and TurtleBot3 ecosystems.
 **Amir Hossein Alishahnejad**
 
 [GitHub](https://github.com/AmirAlishahnejad)
+
+## Current Development Notes
+
+The current implementation is an experimental development
+snapshot tested on Ubuntu 22.04 with ROS 2 Humble and
+Gazebo Classic 11 under WSL2.
+
+Some simulation assets currently use machine-specific
+plugin paths. Portable setup instructions and environment
+configuration will be improved in future updates.
+
+## Third-Party Software
+
+See [Third-Party Notices](THIRD_PARTY_NOTICES.md)
+for source attribution and license information.

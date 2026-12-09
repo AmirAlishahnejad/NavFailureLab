@@ -1,0 +1,17 @@
+scenario_id: S00_SmokeTest
+description: Basic navigation pipeline validation
+
+seed: 42
+
+initial_pose:
+  x: -2.0
+  y: -0.5
+  yaw: 0.0
+
+goal_pose:
+  x: -1.35
+  y: -0.5
+  yaw: 0.0
+
+timeout_sim_sec: 60.0
+timeout_wall_sec: 120.0

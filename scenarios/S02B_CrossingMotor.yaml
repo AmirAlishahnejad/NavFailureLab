@@ -1,0 +1,26 @@
+scenario_id: S02B_CrossingMotor
+description: Crossing obstacle with force-limited joint motor
+environment: E01_OpenSpace
+world: simulation/worlds/E01_CrossingMotor.world
+map: simulation/maps/E01_OpenSpace.yaml
+seed: 42
+initial_pose:
+  x: -2.0
+  y: 0.0
+  yaw: 0.0
+goal_pose:
+  x: 2.0
+  y: 0.0
+  yaw: 0.0
+timeout_sim_sec: 60.0
+timeout_wall_sec: 120.0
+dynamic_obstacle:
+  x: 0.0
+  start_y: 2.0
+  end_y: -2.0
+  radius_m: 0.15
+  height_m: 0.35
+  speed_mps: 0.2
+  motion_model: force_limited_prismatic
+  mass_kg: 5.0
+  motor_force_n: 10.0

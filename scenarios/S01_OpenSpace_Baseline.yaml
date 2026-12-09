@@ -1,0 +1,22 @@
+scenario_id: S01_OpenSpace_Baseline
+description: Open space navigation without internal obstacles
+
+environment: E01_OpenSpace
+
+world: simulation/worlds/E01_OpenSpace.world
+map: simulation/maps/E01_OpenSpace.yaml
+
+seed: 42
+
+initial_pose:
+  x: -2.0
+  y: 0.0
+  yaw: 0.0
+
+goal_pose:
+  x: 2.0
+  y: 0.0
+  yaw: 0.0
+
+timeout_sim_sec: 60.0
+timeout_wall_sec: 120.0

@@ -1,0 +1,23 @@
+scenario_id: S02_CrossingObstacle
+description: Single moving crossing obstacle
+environment: E01_OpenSpace
+world: simulation/worlds/E01_CrossingObstacle.world
+map: simulation/maps/E01_OpenSpace.yaml
+seed: 42
+initial_pose:
+  x: -2.0
+  y: 0.0
+  yaw: 0.0
+goal_pose:
+  x: 2.0
+  y: 0.0
+  yaw: 0.0
+timeout_sim_sec: 60.0
+timeout_wall_sec: 120.0
+dynamic_obstacle:
+  x: 0.0
+  start_y: 2.0
+  end_y: -2.0
+  radius_m: 0.15
+  height_m: 0.35
+  speed_mps: 0.2
